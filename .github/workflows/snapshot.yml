@@ -1,0 +1,10 @@
+name: Published data consistency
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m unittest test_snapshot

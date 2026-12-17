@@ -50,6 +50,12 @@ python -m spacy download en_core_web_sm
 ```
 
 ## Run
+ 
+![Annual language trends](figures/fig1_trends.png)
+
+For an offline consistency check, run `python -m unittest test_snapshot`. This compares the two platform counts and annual totals with the published snapshot and checks all eleven figure files.
+
+The runner below covers steps 2–6. Run scripts 7–9 separately for the additional figures.
 
 ```bash
 python run_all.py
